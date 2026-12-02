@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#254d40"><meta name="description" content="18道关于财富、时间、事业与生活的选择题。用选择认识自己，用追问理解自己。纯本地计算。">
+<title>人生选择题 · 给自己一点思考的时间</title>
+<style>
+:root{--ink:#233c33;--muted:#6c7871;--green:#254d40;--line:#dbe2dc;--paper:#fffefa;--canvas:#f2f4ef;--accent:#d8e7bb;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--canvas);font-size:16px}
+*{box-sizing:border-box}body{margin:0}button,input,textarea{font:inherit}button,a,input,label{-webkit-tap-highlight-color:transparent}button{cursor:pointer}button:disabled{cursor:default;opacity:.4}a{color:inherit}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #9cae61;outline-offset:4px}[hidden]{display:none!important}.topbar{height:88px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 5vw}.brand{text-decoration:none;font-weight:650;display:flex;gap:12px;align-items:center;font-size:18px}.brand-mark{font-size:36px;font-weight:400}.brand-en{font-size:12px;letter-spacing:2px;color:var(--muted);font-weight:400;margin-left:10px}.text-btn{border:0;background:transparent;padding:10px 4px;color:var(--green);font-size:14px}.layout{max-width:1330px;padding:54px 5vw 28px;display:grid;grid-template-columns:310px minmax(0,1fr);gap:64px;margin:auto}.eyebrow{font-size:12px;letter-spacing:2px;color:var(--muted);line-height:1.7}.sidebar h1{font-family:Georgia,"Songti SC","SimSun",serif;font-size:46px;line-height:1.45;font-weight:500;letter-spacing:1px;margin:23px 0}.intro{color:var(--muted);font-size:15px;line-height:2}.journey{margin:40px 0 0 9px;border-left:1px solid #ccd7c9;display:grid;gap:29px}.journey>div{position:relative;padding-left:24px;font-size:15px;color:#849087}.journey>div:before{content:"";width:9px;height:9px;border-radius:50%;background:#cbd5c9;border:4px solid var(--canvas);box-sizing:content-box;position:absolute;left:-9px;top:0}.journey .current{color:var(--green);font-weight:650}.journey .current:before{background:var(--green)}.journey span{display:block;font-size:13px;font-weight:400;margin-top:8px}.sidebar-foot{display:flex;align-items:center;gap:16px;border-top:1px solid var(--line);margin-top:46px;padding-top:20px;font-size:13px;line-height:1.8;color:var(--muted)}.leaf{font-size:48px;color:#91a67a}main{min-width:0}.quiz-card,.report-card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:34px 38px;box-shadow:0 12px 36px #213e3105}.quiz-meta{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:13px}.quiz-meta #category{color:var(--green);font-size:14px}.progress{height:4px;background:#e8ede4;margin-top:18px;border-radius:5px;overflow:hidden}.progress>div{height:100%;background:var(--green);transition:width .2s}.question-heading{margin:30px 0 23px}.question-heading .eyebrow{font-size:12px;letter-spacing:1px;color:#89947d}.question-heading h2{font-size:27px;line-height:1.55;font-weight:600;letter-spacing:.2px;margin:10px 0 12px;outline:none}.question-heading>p:last-child{font-size:14px;color:var(--muted);line-height:1.85;margin:0}fieldset{border:0;margin:0;padding:0;min-width:0;display:grid;gap:12px}.option{display:flex;align-items:center;gap:16px;position:relative;border:1px solid var(--line);border-radius:12px;padding:18px;cursor:pointer;transition:background .15s,border-color .15s}.option:hover{background:#f5f7f0;border-color:#98ad8c}.option:has(input:checked){background:#f0f5e8;border-color:var(--green);box-shadow:inset 0 0 0 1px var(--green)}.option input{position:absolute;opacity:0;width:1px;height:1px}.option:has(input:focus-visible){outline:3px solid #9cae61;outline-offset:3px}.option-letter{display:grid;place-items:center;flex-shrink:0;border:1px solid var(--line);width:32px;height:32px;border-radius:50%;color:var(--muted);font-family:Georgia,serif;font-size:15px}.option:has(input:checked) .option-letter{background:var(--green);color:white;border-color:var(--green)}.option strong{display:block;font-size:16px;font-weight:550;line-height:1.6}.option small{display:block;font-size:13px;color:var(--muted);line-height:1.7;margin-top:3px}.question-actions{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--line);padding-top:23px;margin-top:28px}.keyboard-hint{color:#899389;font-size:12px}.btn{border:1px solid transparent;padding:12px 22px;border-radius:8px;font-size:14px;line-height:1.6}.primary{background:var(--green);color:white}.primary:hover:not(:disabled){background:#183d30}.secondary{background:#edf1e7;color:var(--green);border-color:#dfe6d7}.branch-note{font-size:12px;line-height:1.7;color:var(--muted);margin:18px 0 0}.main-foot{display:flex;justify-content:space-between;gap:14px;margin:22px 4px 0;font-size:12px;color:var(--muted)}.save-note{text-align:center;font-size:12px;line-height:1.7;color:var(--muted)}.report-hero{background:var(--green);border-radius:16px;padding:30px;color:white;margin-bottom:22px}.report-hero .eyebrow{color:#c9d9c3}.report-hero h2{font-size:32px;line-height:1.5;margin:14px 0}.report-hero p{font-size:14px;line-height:1.9;color:#e1e9dc}.report-count{font-size:13px;color:#d5e3cc}.report-card{padding:28px 32px}.report-section{padding:22px 0;border-bottom:1px solid var(--line)}.report-section:first-child{padding-top:0}.report-section h3{font-size:18px;font-weight:600;margin:0 0 12px}.report-section p,.report-section li{font-size:15px;line-height:1.95;color:#53675b}.report-section ul,.report-section ol{padding-left:22px}.report-section li+li{margin-top:10px}.evidence{color:var(--muted);font-size:13px}.evidence summary{cursor:pointer;padding:8px 0}.evidence p{font-size:13px;margin:8px 0}.answer-row{padding:16px 0;border-top:1px solid var(--line);display:flex;align-items:center;gap:12px}.answer-row>div{flex:1}.answer-row p{font-size:14px;margin:0 0 6px}.answer-row strong{font-size:14px;font-weight:500;color:var(--green)}.report-actions{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 14px}.report-note{font-size:12px;color:var(--muted);line-height:1.8}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}dialog{border:1px solid var(--line);border-radius:16px;padding:28px;max-width:560px;width:calc(100% - 32px);color:var(--ink);background:var(--paper)}dialog::backdrop{background:#16312680}dialog h2{font-size:23px}dialog p{font-size:14px;line-height:1.8}dialog label{display:block;font-size:14px;margin:16px 0 8px}textarea{width:100%;resize:vertical;padding:12px;border:1px solid #adbda9;border-radius:8px;font-size:14px}.dialog-close{float:right}.dialog-actions{display:flex;justify-content:flex-end;gap:10px}#dialog-error{color:#963e2f;min-height:20px}#toast{position:fixed;bottom:28px;left:50%;transform:translateX(-50%);background:#203e32;color:white;border-radius:10px;padding:13px 20px;font-size:14px;box-shadow:0 6px 30px #0002;z-index:10;max-width:90vw;opacity:0;pointer-events:none;transition:opacity .2s}#toast.visible{opacity:1}
+@media(min-width:1400px){.layout{padding-left:30px;padding-right:30px;gap:95px;grid-template-columns:340px minmax(0,1fr)}}
+@media(max-width:1000px){.layout{grid-template-columns:240px minmax(0,1fr);gap:30px;padding-top:35px}.sidebar h1{font-size:38px}.quiz-card{padding:27px}.brand-en{display:none}.keyboard-hint{display:none}}
+@media(max-width:720px){.topbar{height:70px;padding:0 20px}.brand{font-size:16px;gap:8px}.brand-mark{font-size:30px}.layout{display:block;padding:25px 16px}.sidebar .eyebrow{font-size:10px}.sidebar h1{font-size:31px;margin:12px 0;line-height:1.4}.sidebar h1 br{display:none}.intro{font-size:14px;margin:8px 0 24px}.intro br{display:none}.journey,.sidebar-foot{display:none}.quiz-card,.report-card{border-radius:16px;padding:24px 20px}.question-heading{margin-top:24px}.question-heading h2{font-size:23px}.option{padding:15px 13px;gap:12px}.option small{font-size:13px}.question-actions{margin-top:23px}.main-foot{font-size:11px}.report-hero{padding:24px}.report-hero h2{font-size:27px}.report-actions .btn{flex:1;white-space:nowrap;padding:12px}.answer-row{align-items:flex-start}.report-section p,.report-section li{font-size:14px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{body{background:white}.topbar,.sidebar,.main-foot,.save-note,.report-actions,.answer-row button,#toast,dialog{display:none!important}.layout{display:block;padding:0}.report-hero{color:var(--ink);background:white;border:1px solid var(--line)}.report-hero p,.report-hero .eyebrow{color:var(--ink)}.report-card{box-shadow:none}.report-section{break-inside:avoid}}
+
+</style>
+
+</head>
+<body>
+<header class="topbar"><a class="brand" href="" aria-label="人生选择题首页"><span class="brand-mark" aria-hidden="true">✳</span> 人生选择题 <span class="brand-en">LIFE CHOICES</span></a><button class="text-btn" id="import-open">导入答案</button></header>
+<div class="layout">
+<aside class="sidebar">
+ <div class="eyebrow">A LITTLE TIME FOR YOURSELF</div>
+ <h1>在选择里，<br>看见自己。</h1>
+ <p class="intro">用选择认识自己，<br>用追问理解自己。<br>没有标准答案，只有你真正想要的人生。</p>
+ <div class="journey" aria-label="探索阶段"><div id="stage-base">基础偏好 <span>人生、时间与财富</span></div><div id="stage-deep">深入探索 <span>跟随你的选择继续追问</span></div><div id="stage-result">我的人生画像 <span>理解取舍，找到下一步</span></div></div>
+ <div class="sidebar-foot"><span class="leaf" aria-hidden="true">❧</span><p>不急着找到最好的答案。<br>先诚实地听听自己的声音。</p></div>
+</aside>
+<main id="main" tabindex="-1">
+ <section class="quiz-card" id="quiz" aria-labelledby="question-title">
+  <div class="quiz-meta"><span id="category"></span><span id="progress-text"></span></div>
+  <div class="progress" id="progress" role="progressbar" aria-label="当前路径答题进度" aria-valuemin="0" aria-valuemax="100"><div id="progress-fill"></div></div>
+  <div class="question-heading"><p class="eyebrow" id="question-phase"></p><h2 id="question-title" tabindex="-1"></h2><p id="question-desc"></p></div>
+  <fieldset id="options"><legend class="sr-only">请选择最符合你的答案</legend></fieldset>
+  <div class="question-actions"><button id="back" class="text-btn">上一题</button><span class="keyboard-hint">选好后，继续探索</span><button id="next" class="btn primary" disabled>下一题</button></div>
+  <p id="branch-note" class="branch-note"></p>
+ </section>
+ <section id="result" hidden aria-label="我的人生画像"></section>
+ <footer class="main-foot"><span>18 道题库 · 路径随选择变化</span><span>本地计算 · 无需注册</span></footer>
+ <p class="save-note" id="save-note"></p>
+ <noscript><p>请开启浏览器 JavaScript 后重新打开，本网页所有计算均在本地完成。</p></noscript>
+</main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="transfer-dialog"><form method="dialog"><button class="dialog-close text-btn" aria-label="关闭">关闭</button><h2 id="dialog-title">导入答案</h2><p id="dialog-desc"></p><label for="transfer-text" id="transfer-label">答案代码或分享链接</label><textarea id="transfer-text" rows="7" spellcheck="false"></textarea><p id="dialog-error" role="alert"></p><div class="dialog-actions"><button type="button" id="import-confirm" class="btn primary">导入并继续</button><button class="btn secondary">关闭</button></div></form></dialog>
+<dialog id="reset-dialog"><form method="dialog"><h2>重新开始这次探索？</h2><p>将清空此浏览器中保存的答案。</p><div class="dialog-actions"><button value="cancel" class="btn secondary">保留答案</button><button value="reset" class="btn primary">重新测试</button></div></form></dialog>
+<script>
+/* 题库沿用原对话的 18 道题。无网络依赖。 */
+(function(root){
+const questions = [
+{
+ id:"q1",tag:"01 / 人生价值观",
+ title:"假如人生可以提前看到结局，你选择哪一种？",
+ desc:"没有标准答案，选择你真正向往的生活。",
+ options:[
+ ["A","富有但忙碌","45岁拥有几千万，但年轻时错过很多旅行、陪伴和体验。"],
+ ["B","平凡但幸福","收入普通，有稳定工作、相爱的伴侣和充足的个人时间。"],
+ ["C","自由但不确定","做喜欢的事情，体验不同生活，但收入不稳定。"],
+ ["D","成功但孤独","事业、地位和财富都有，却缺少真正的理解和归属。"]
+ ]},
+{
+ id:"q2",tag:"02 / 时间与财富",
+ title:"你愿意用青春换取财富吗？",
+ options:[
+ ["A","提前享受人生","每年收入25万，工作轻松，从30岁开始享受生活。"],
+ ["B","先苦后甜","努力15年，每年收入100万，45岁实现财富自由。"]
+ ]},
+{
+ id:"q3",tag:"03 / 安全感与自由",
+ title:"经济安全感和个人自由，你更看重哪个？",
+ options:[
+ ["A","经济安全感","年收入35万，工作稳定，每天工作9小时。"],
+ ["B","自由和兴趣","年收入15万，做喜欢的工作，每天工作5小时。"]
+ ]},
+{
+ id:"q4",tag:"04 / 工作与财富",
+ title:"如果已经有300万存款，你还愿意努力吗？",
+ options:[
+ ["A","继续积累","年收入35万，每天工作9小时。"],
+ ["B","换取更多时间","年收入15万，每天工作5小时。"]
+ ]},
+{
+ id:"q5",tag:"05 / 成长观",
+ title:"你真的需要不断成长吗？",
+ options:[
+ ["A","不断成长","持续学习、探索、经营事业，追求进步。"],
+ ["B","知足常乐","不刻意证明自己，享受简单快乐的生活。"]
+ ]},
+{
+ id:"q6",tag:"06 / 人生遗憾",
+ title:"60岁回顾人生，你更害怕哪种遗憾？",
+ options:[
+ ["A","事业遗憾","没有做出一番事业，没有获得足够成就。"],
+ ["B","生活遗憾","错过喜欢的人、想去的地方和人生体验。"]
+ ]},
+{
+ id:"q7",tag:"07 / 社会比较",
+ title:"当你过得不错，却发现朋友比你成功很多，你怎么办？",
+ options:[
+ ["A","重新奋斗","追赶别人，争取更好的事业和财富。"],
+ ["B","继续自己的生活","接受差距，不为了比较牺牲已有的幸福。"]
+ ]},
+{
+ id:"q8",tag:"08 / 消费观",
+ title:"每个月有2万元结余，你会怎么分配？",
+ desc:"假设必要生活开支已经扣除。",
+ options:[
+ ["A","储蓄18000，体验2000","90%积累，10%享受。"],
+ ["B","储蓄15000，体验5000","75%积累，25%享受。"],
+ ["C","各10000","50%积累，50%享受。"],
+ ["D","储蓄5000，体验15000","25%积累，75%享受。"]
+ ]},
+{
+ id:"q9",tag:"09 / 风险与生存",
+ title:"假设你失业了，存款只够维持一年，你会怎么做？",
+ options:[
+ ["A","立即找工作","先恢复收入和安全感。"],
+ ["B","休息半年到一年","给自己时间，慢慢寻找喜欢的工作。"],
+ ["C","尝试自己的事业","接受一定失败风险，探索新方向。"]
+ ]},
+{
+ id:"q10",tag:"10 / 财富安全线",
+ title:"你需要多少存款，才会真正有经济安全感？",
+ options:[
+ ["A","50万元","达到基本心理安全线。"],
+ ["B","100万元","有一定缓冲和选择空间。"],
+ ["C","300万元","希望拥有较充分的经济保障。"],
+ ["D","500万元","需要更多财富储备。"],
+ ["E","1000万元","希望拥有更大的自由空间。"],
+ ["F","没有固定数字","只要没有稳定收入，就会缺乏安全感。"]
+ ]},
+{
+ id:"q11",tag:"11 / 财富与自由",
+ title:"假设你已经达到自己的财富安全线，却突然失业，你会怎么做？",
+ options:[
+ ["A","立即找工作","恢复稳定现金流。"],
+ ["B","给自己半年到一年","休息、旅行、思考，再寻找喜欢的工作。"],
+ ["C","探索另一种人生","尝试感兴趣的事业，接受一定风险。"]
+ ]},
+{
+ id:"q12",tag:"12 / 财富目标",
+ title:"假设35岁已经拥有300万元存款，你会怎么选择？",
+ options:[
+ ["A","继续努力","争取拥有1000万元资产。"],
+ ["B","保持工作强度","不再刻意追求升职，把更多收入用于生活。"],
+ ["C","降低工作强度","减少收入，换取更多个人时间。"]
+ ]},
+{
+ id:"q13",tag:"13 / 家庭与责任",
+ title:"如果个人自由与家庭经济责任发生冲突，你会怎么选择？",
+ options:[
+ ["A","优先家庭保障","先确保家庭经济稳定。"],
+ ["B","优先陪伴","愿意降低物质水平，换取更多陪伴。"],
+ ["C","寻找平衡","根据家庭实际情况调整工作和生活。"]
+ ]},
+{
+ id:"q14",tag:"14 / 工作与理想",
+ title:"如果喜欢的工作收入不高，但足够维持家庭生活，你愿意长期做吗？",
+ options:[
+ ["A","愿意","喜欢和时间比额外收入更重要。"],
+ ["B","不愿意","仍然希望不断提升收入和家庭保障。"],
+ ["C","看情况","取决于未来责任和发展空间。"]
+ ]},
+{
+ id:"q15",tag:"15 / 成就与认可",
+ title:"当生活已经足够好，你还会主动追求更高的社会地位吗？",
+ options:[
+ ["A","会","成就和影响力仍然重要。"],
+ ["B","不会","不需要通过地位证明自己。"],
+ ["C","看情况","有兴趣就争取，没有也不强求。"]
+ ]},
+{
+ id:"q16",tag:"16 / 生存底线",
+ title:"如果喜欢的工作连续半年没有收入，你能接受吗？",
+ options:[
+ ["A","不能接受","必须先有稳定收入。"],
+ ["B","可以接受","只要有储蓄，就愿意尝试。"],
+ ["C","看情况","取决于家庭责任和存款。"]
+ ]},
+{
+ id:"q17",tag:"17 / 成就动机",
+ title:"如果没有任何人知道你的成绩，你还会追求事业成功吗？",
+ options:[
+ ["A","会","创造和实现目标本身就让我满足。"],
+ ["B","不会","社会认可对我很重要。"],
+ ["C","部分会","既有内在兴趣，也有外部期待。"]
+ ]},
+{
+ id:"q18",tag:"18 / 人生选择",
+ title:"如果你已经有300万存款，没有负债，突然失业，你会怎么做？",
+ options:[
+ ["A","立即找工作","先恢复收入，建立安全感。"],
+ ["B","休息半年到一年","给自己时间旅行、休息，寻找喜欢的工作。"],
+ ["C","探索另一种人生","拿出一部分资金尝试感兴趣的事业。"]
+ ]}
+];
+if(typeof module==='object' && module.exports) module.exports=questions;
+else root.LifeQuestions=questions;
+})(typeof globalThis!=='undefined'?globalThis:this);
+
+</script>
+<script>
+(function(root){
+'use strict';
+const questions=typeof module==='object'&&module.exports?require('./questions.js'):root.LifeQuestions;
+const byId=Object.fromEntries(questions.map(q=>[q.id,q]));
+function route(a={}){
+ const p=questions.slice(0,8).map(q=>q.id);
+ if(a.q3==='A'||a.q4==='A')p.push('q9','q10','q11');
+ else p.push('q16','q10','q11','q9');
+ if(a.q1==='A'||a.q1==='D'||a.q5==='A'||a.q6==='A')p.push('q17','q15');
+ if(a.q3==='B'||a.q4==='B'||a.q1==='C')p.push('q14','q16');
+ p.push('q12','q13','q18');
+ return [...new Set(p)];
+}
+function clean(input){
+ const valid={};
+ if(input&&typeof input==='object'&&!Array.isArray(input))for(const q of questions){
+  if(Object.hasOwn(input,q.id)&&q.options.some(o=>o[0]===input[q.id]))valid[q.id]=input[q.id];
+ }
+ const ids=route(valid);return Object.fromEntries(ids.filter(id=>valid[id]).map(id=>[id,valid[id]]));
+}
+function choose(input,id,value){
+ let a=clean(input);
+ if(!route(a).includes(id)||!byId[id].options.some(o=>o[0]===value))throw Error('无效选项');
+ const old=a[id];a[id]=value;
+ // 财富安全线改变后，同一题的假设前提发生变化，需要重新回答。
+ if(id==='q10'&&old!==value)delete a.q11;
+ return clean(a);
+}
+const label=(a,id)=>byId[id]?.options.find(o=>o[0]===a[id])?.[1]||'未回答';
+function titleFor(a){
+ if(a.q3==='A'&&a.q4==='A')return '安全感优先型';
+ if(a.q3==='B'&&a.q4==='B')return '自由体验型';
+ if(a.q1==='A'||a.q1==='D')return '成就追求型';
+ if(a.q1==='B'&&a.q6==='B')return '幸福生活型';
+ return '综合平衡型';
+}
+function report(input){
+ const a=clean(input),ids=route(a);
+ if(ids.some(id=>!a[id]))throw Error('请先完成当前路径中的所有题目');
+ const evidence=(...keys)=>keys.filter(k=>a[k]).map(k=>({id:k,title:byId[k].title,answer:label(a,k)}));
+ const wealth={A:'你把九成结余留给积累，更重视未来储备。',B:'你把四分之三结余留给积累，同时给体验留出空间。',C:'你愿意把结余平均分给积累与体验。',D:'你把更多结余用于当下体验。'}[a.q8];
+ const sections=[
+ {title:'你想把生活过成什么样',text:({A:'你向往财富带来的选择空间，也愿意接受忙碌的代价。',B:'稳定的关系、个人时间和日常幸福，是你向往的生活重心。',C:'你更向往自主和探索，愿意为不同体验接受一定不确定性。',D:'事业、地位和成果对你有吸引力，即使这种生活可能缺少归属感。'})[a.q1]+(a.q6==='A'?'回顾人生时，你更在意是否做出过事业。':'回顾人生时，你更在意是否错过关系与体验。'),evidence:evidence('q1','q6')},
+ {title:'财富与时间的交换',text:wealth+(a.q2==='A'?'你更愿意现在就拥有可支配时间。':'你愿意投入一段高强度工作，换取未来的财富空间。')+'你选择的主观经济安全线是“'+label(a,'q10')+'”。',evidence:evidence('q2','q8','q10')},
+ {title:'工作强度会随条件改变吗',text:(a.q3===a.q4?(a.q3==='A'?'有无额外存款，你都更偏向高收入和保障。':'有无额外存款，你都更偏向兴趣和可支配时间。'):'拥有300万元后，你的选择发生了变化，说明工作取舍会随经济条件调整。')+({A:'在35岁拥有300万元的设定里，你仍想把资产积累到1000万元。',B:'在35岁拥有300万元的设定里，你会维持工作强度，把更多收入用于生活。',C:'在35岁拥有300万元的设定里，你愿意降低工作强度。'})[a.q12]+(a.q14?'对于足够维持家庭生活的兴趣工作，你的态度是“'+label(a,'q14')+'”。':''),evidence:evidence('q3','q4','q12','q14')},
+ {title:'成长、竞争和认可',text:(a.q5==='A'?'持续成长是你认可的生活方式。':'你更认可知足与自我接纳。')+(a.q7==='A'?'看到朋友更成功时，你会重新投入竞争。':'看到朋友更成功时，你倾向于保持自己的节奏。')+(a.q17?({A:'即使无人知道成绩，你仍愿意追求事业成功，内在满足是动力之一。',B:'如果无人知道成绩，你会降低追求，外界认可对你有影响。',C:'你的事业动力同时包含兴趣与外部期待。'})[a.q17]:'')+(a.q15?'对于生活已足够好后继续追求地位，你选择“'+label(a,'q15')+'”。':''),evidence:evidence('q5','q7','q17','q15')},
+ {title:'收入中断时，你会怎么选',text:'当存款仅够一年时，你选择“'+label(a,'q9')+'”；达到自定安全线后，你选择“'+label(a,'q11')+'”；在300万元且无负债的条件下，你选择“'+label(a,'q18')+'”。'+(a.q9===a.q11?'前两种条件下的选择一致，说明这份偏好在题设变化后仍然存在。':'前两种条件下的选择不同，说明经济缓冲会影响你对休息和探索的接受程度。')+(a.q16?'对喜欢的工作半年无收入，你的回答是“'+label(a,'q16')+'”。':''),evidence:evidence('q9','q11','q18','q16')},
+ {title:'关系与家庭责任',text:({A:'自由与家庭责任冲突时，你优先保证家庭经济稳定。可以和家人明确保障范围与可接受的工作强度。',B:'你愿意降低物质水平换取陪伴。可以和家人具体讨论哪些支出能够减少、哪些承诺需要保留。',C:'你会根据家庭实际情况调整工作和生活。可以把收入、时间和分工放在同一次讨论里。'})[a.q13],evidence:evidence('q13')}
+ ];
+ const tensions=[];
+ if(a.q3==='B'&&a.q9==='A')tensions.push('你向往自由，但只有一年储备时会优先恢复收入。自由可能需要一笔你认可的安全垫。');
+ if(a.q6==='B'&&['A','B'].includes(a.q8))tensions.push('你怕错过生活体验，同时把大部分结余用于积累。可以核对体验预算是否支持你重视的生活。');
+ if(a.q1==='B'&&a.q7==='A')tensions.push('你向往平凡幸福，也会被朋友的成功推动。可以区分自己的愿望与比较带来的压力。');
+ if(a.q5==='B'&&a.q17==='A')tensions.push('你希望知足，又能从无人知晓的事业成绩里获得满足。安稳生活和内在创造欲可能同时存在。');
+ if(a.q10==='F'&&a.q11!=='A')tensions.push('你把稳定收入视为安全感来源，但在假设有充分缓冲时愿意暂停工作。可以进一步明确能接受的无收入期限。');
+ if(a.q11!==a.q18)tensions.push('自定安全线与300万元无负债的情境触发了不同选择。两种条件在你心里可能并不等价。');
+ if(!tensions.length)tensions.push('这些回答暂未触发预设的取舍提示。你可以用一次真实决定，观察自己的偏好是否随情境改变。');
+ const actions=[a.q10==='F'?'写下无收入时可接受的最长缓冲期，以及让你安心的收入条件。':'把“'+label(a,'q10')+'”这个心理目标，和家庭实际支出、负债及责任分别列出来。',a.q6==='B'?'为最想完成的一项生活体验安排具体时间和预算。':'为一个自己在意的事业目标安排有边界的投入时间。',a.q18==='C'?'把想尝试的事业拆成小规模实验，先写好可投入的时间与资金上限。':a.q18==='B'?'为休息期安排一个复盘日期，届时检查自己的精力、支出与下一步方向。':'列出下一份工作必须满足的三项条件，把收入与个人时间一起考虑。'];
+ return {title:titleFor(a),count:ids.length,sections,tensions,actions,answers:a};
+}
+function encode(a){return JSON.stringify({v:1,a:clean(a)});}
+function decode(raw){
+ if(typeof raw!=='string'||raw.length>6000)throw Error('分享内容过长或无效');
+ let obj;try{obj=JSON.parse(raw);}catch{throw Error('无法识别分享内容，请粘贴完整的答案代码');}
+ if(!obj||obj.v!==1||!obj.a||typeof obj.a!=='object'||Array.isArray(obj.a))throw Error('分享版本或格式不支持');
+ for(const [id,value]of Object.entries(obj.a))if(!byId[id]||!byId[id].options.some(o=>o[0]===value))throw Error('分享内容包含无效题目或选项');
+ const a=clean(obj.a);if(!Object.keys(a).length)throw Error('分享内容没有有效答案');return a;
+}
+function textReport(a){const r=report(a);return ['人生选择题 · '+r.title,'完成 '+r.count+' 题','',...r.sections.flatMap(s=>[s.title,s.text,'']), '值得再想一想',...r.tensions,'','下一步可以做',...r.actions,'','我的全部选择',...route(a).map(id=>byId[id].title+'\n'+a[id]+' · '+label(a,id)),'','这是基于固定规则的自我探索结果，不是经过科学验证的心理测评。'].join('\n');}
+const api={questions,byId,route,clean,choose,label,report,encode,decode,textReport};
+if(typeof module==='object'&&module.exports)module.exports=api;else root.Life=api;
+})(typeof globalThis!=='undefined'?globalThis:this);
+
+</script>
+<script>
+/* 浏览器界面层；core.js 负责可独立验证的确定性逻辑。 */
+(()=>{
+'use strict';
+const L=window.Life,$=id=>document.getElementById(id),KEY='life-choices-v1';
+let a={},current='q1',view='quiz',storageOK=true,timer;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function toast(s){$('toast').textContent=s;$('toast').classList.add('visible');clearTimeout(timer);timer=setTimeout(()=>$('toast').classList.remove('visible'),3500);}
+function firstMissing(){return L.route(a).find(id=>!a[id]);}
+function persist(){try{localStorage.setItem(KEY,JSON.stringify({v:1,a,current,view}));}catch{storageOK=false;}$('save-note').textContent=storageOK?'进度自动保存在此浏览器，你可以随时回来。':'此浏览器无法保存进度，关闭前可复制答案代码以便恢复。';}
+function stage(){for(const id of ['base','deep','result'])$('stage-'+id).classList.toggle('current',id===(view==='result'?'result':Number(current.slice(1))<=8?'base':'deep'));}
+function render(focus=false){
+ a=L.clean(a);const path=L.route(a);
+ if(view==='result'&&firstMissing()){view='quiz';current=firstMissing();}
+ $('quiz').hidden=view==='result';$('result').hidden=view!=='result';
+ if(view==='result'){renderReport();}else{
+  if(!path.includes(current))current=firstMissing()||path[0];
+  const q=L.byId[current],i=path.indexOf(current),done=path.filter(id=>a[id]).length;
+  $('category').textContent=q.tag.replace(/^\d+\s*\/\s*/,'');
+  $('progress-text').textContent=`第 ${i+1} / ${path.length} 题`;
+  $('progress-fill').style.width=(done/path.length*100)+'%';$('progress').setAttribute('aria-valuenow',Math.round(done/path.length*100));$('progress').setAttribute('aria-valuetext',`当前路径已回答 ${done} / ${path.length} 题`);
+  $('question-phase').textContent=Number(q.id.slice(1))<=8?'认识你的基础偏好':'根据你的选择，深入聊一聊';
+  $('question-title').textContent=q.title;
+  $('question-desc').textContent=current==='q11'?(a.q10==='F'?'你没有固定的安全数字。这里假设已具备你认可的经济缓冲，再考虑失去稳定收入的情况。':'这里假设你已拥有 '+L.label(a,'q10')+' 存款，其他条件与前面相同。'):(q.desc||'把自己放进这个情境，选择最接近真实想法的一项。');
+  $('options').innerHTML='<legend class="sr-only">请选择最符合你的答案</legend>'+q.options.map(o=>`<label class="option"><input type="radio" name="answer" value="${o[0]}" ${a[q.id]===o[0]?'checked':''}><span class="option-letter" aria-hidden="true">${o[0]}</span><span><strong>${esc(o[1])}</strong><small>${esc(o[2])}</small></span></label>`).join('');
+  $('back').disabled=i===0;$('next').disabled=!a[current];$('next').textContent=i===path.length-1?'查看我的人生画像':'下一题';
+  $('branch-note').textContent='题目数量会随选择调整。返回修改后，失效分支的答案会自动清除。';
+ }
+ stage();persist();if(focus){(view==='result'?$('report-title'):$('question-title')).focus();$('main').scrollIntoView({block:'start',behavior:'auto'});}
+}
+$('options').addEventListener('change',e=>{
+ if(!e.target.matches('input[name="answer"]'))return;
+ const value=e.target.value,old=a,updated=L.choose(a,current,value),removed=Object.keys(old).filter(id=>!updated[id]);
+ a=updated;render();$('options').querySelector(`input[value="${value}"]`).focus();
+ if(removed.length)toast(`已清理 ${removed.length} 个失效或情境已变化的答案`);
+});
+$('back').onclick=()=>{const p=L.route(a),i=p.indexOf(current);if(i>0){current=p[i-1];render(true);}};
+$('next').onclick=()=>{if(!a[current])return;const p=L.route(a),i=p.indexOf(current);if(i<p.length-1)current=p[i+1];else if(firstMissing())current=firstMissing();else view='result';render(true);};
+function renderReport(){
+ const r=L.report(a);
+ $('result').innerHTML=`<div class="report-hero"><div class="eyebrow">YOUR LIFE, YOUR CHOICES</div><h2 id="report-title" tabindex="-1">${esc(r.title)}</h2><p>这份画像，来自你对时间、财富、事业与关系的取舍。<br>它记录此刻的偏好，也给未来的自己留一点思考空间。</p><div class="report-count">已完成 ${r.count} 道题 · 固定规则生成</div></div><div class="report-card">${r.sections.map(s=>`<section class="report-section"><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p><details class="evidence"><summary>查看判断依据 · ${s.evidence.length} 个选择</summary>${s.evidence.map(e=>`<p>${esc(e.title)}<br>你的选择：${esc(e.answer)}</p>`).join('')}</details></section>`).join('')}<section class="report-section"><h3>值得再想一想</h3><p>同一份答案里，可以同时存在几种愿望。以下是规则识别到的取舍线索。</p><ul>${r.tensions.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></section><section class="report-section"><h3>给下一步留一点空间</h3><ol>${r.actions.map(t=>`<li>${esc(t)}</li>`).join('')}</ol></section><section class="report-section"><h3>你的全部选择</h3><p>随时返回任意一题，重新看看自己的想法。</p>${L.route(a).map(id=>`<div class="answer-row"><div><p>${esc(L.byId[id].title)}</p><strong>${a[id]} · ${esc(L.label(a,id))}</strong></div><button class="text-btn" data-edit="${id}" aria-label="修改${esc(L.byId[id].tag)}">修改</button></div>`).join('')}</section><div class="report-actions"><button class="btn primary" data-action="copy">复制完整报告</button><button class="btn secondary" data-action="share">分享结果</button><button class="btn secondary" data-action="download">下载答案</button><button class="btn secondary" data-action="reset">重新测试</button></div><p class="report-note">所有内容由预设选项和固定规则组合，不调用 AI。相同答案得到相同结果。此工具用于自我反思，不是经过科学验证的心理测评；金额仅是情境设定和主观偏好。</p></div>`;
+}
+$('result').onclick=e=>{
+ const edit=e.target.closest('[data-edit]');if(edit){current=edit.dataset.edit;view='quiz';render(true);return;}
+ const action=e.target.closest('[data-action]')?.dataset.action;
+ if(action==='reset')$('reset-dialog').showModal();
+ if(action==='copy')copy(L.textReport(a),'完整报告已复制');
+ if(action==='share')share();
+ if(action==='download'){
+  const blob=new Blob([L.textReport(a)+'\n\n可导入的答案代码\n'+L.encode(a)],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),link=document.createElement('a');
+  link.href=url;link.download='我的人生选择题.txt';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);toast('答案文件已生成');
+ }
+};
+$('reset-dialog').addEventListener('close',()=>{if($('reset-dialog').returnValue!=='reset')return;a={};current='q1';view='quiz';clearHash();render(true);toast('已开始新的探索');});
+function dialog(mode,text='',description=''){
+ $('dialog-title').textContent=mode==='import'?'导入答案':'复制并分享';$('dialog-desc').textContent=description||'粘贴本项目生成的答案代码或完整分享链接。导入成功后将替换此浏览器当前的答案。';$('transfer-text').value=text;$('transfer-text').readOnly=mode!=='import';$('transfer-label').textContent=mode==='import'?'答案代码或分享链接':'可复制的内容';$('import-confirm').hidden=mode!=='import';$('dialog-error').textContent='';if(!$('transfer-dialog').open)$('transfer-dialog').showModal();$('transfer-text').focus();if(mode!=='import')$('transfer-text').select();
+}
+$('import-open').onclick=()=>dialog('import');
+async function copy(text,message){try{if(!navigator.clipboard?.writeText)throw Error();await navigator.clipboard.writeText(text);toast(message);}catch{dialog('copy',text,'浏览器未允许自动复制，请选中下方内容手动复制。');}}
+function toHash(){return btoa(L.encode(a)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');}
+function fromHash(hash){if(!hash.startsWith('#life='))throw Error('无法识别分享链接');const s=hash.slice(6);if(s.length>6000||!/^[A-Za-z0-9_-]+$/.test(s))throw Error('分享链接内容无效');try{return L.decode(atob(s.replace(/-/g,'+').replace(/_/g,'/')));}catch{throw Error('分享链接无效或版本不支持');}}
+function clearHash(){try{history.replaceState(null,'',location.pathname+location.search);}catch{}}
+function share(){
+ const url=new URL(location.href);url.hash='life='+toHash();
+ if(location.protocol==='file:')dialog('copy',L.encode(a),'你正在使用本地文件。将这段答案代码发给拥有本项目的人，对方点击“导入答案”即可还原结果。');
+ else copy(url.href,'分享链接已复制，链接包含你的选择');
+}
+$('import-confirm').onclick=()=>{try{const value=$('transfer-text').value.trim();let incoming;if(value.startsWith('{'))incoming=L.decode(value);else if(value.startsWith('#life='))incoming=fromHash(value);else incoming=fromHash(new URL(value).hash);a=incoming;current=firstMissing()||L.route(a)[0];view=firstMissing()?'quiz':'result';clearHash();$('transfer-dialog').close();render(true);toast('答案已导入');}catch(e){$('dialog-error').textContent=e.message==='Invalid URL'?'请输入完整分享链接或答案代码':e.message;}};
+try{const saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved?.v===1){a=L.clean(saved.a);current=L.route(a).includes(saved.current)?saved.current:firstMissing()||'q1';view=saved.view==='result'&&!firstMissing()?'result':'quiz';}}catch{storageOK=false;}
+function restoreHash(){if(!location.hash.startsWith('#life='))return;try{a=fromHash(location.hash);current=firstMissing()||L.route(a)[0];view=firstMissing()?'quiz':'result';toast('已还原分享中的答案');}catch(e){toast(e.message);}clearHash();}
+window.addEventListener('hashchange',()=>{restoreHash();render(true);});
+restoreHash();
+render();
+})();
+
+</script>
+</body></html>
